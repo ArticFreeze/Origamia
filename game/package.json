@@ -7,7 +7,7 @@
     "js-cookie": "^2.2.1",
     "react": "^16.11.0",
     "react-dom": "^16.11.0",
-    "react-scripts": "^3.4.1",
+    "react-scripts": "^5.0.1",
     "unit.js": "^2.1.1"
   },
   "scripts": {
